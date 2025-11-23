@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+
+  <title>Frontend Mentor | News homepage</title>
+
+  <style>
+    body {
+      background-color: rgb(240, 240, 240);
+      display: flex;
+      flex-direction: row;
+    }
+
+    .container {
+      margin-top: 50px;
+      margin-left: 15px;
+      background-color: rgb(255, 255, 255);
+      width: 1400px;
+      min-height: 80vh;
+    }
+
+    .top {
+      padding: 50px;
+      display: flex;
+      justify-content: space-between;
+      align-items: start;
+    }
+
+    a {
+      text-decoration: none;
+      font-size: 1rem;
+      margin-left: 15px;
+      color: black;
+    }
+
+    button {
+      background-color: rgb(213, 43, 21);
+      width: 200px;
+      height: 60px;
+      margin-right: 140px;
+      font-size: 25px;
+    }
+
+    .box {
+      background-color: rgb(4, 4, 54);
+      width: 280px;
+      height: 500px;
+      color: white;
+      padding-left: 20px;
+      padding-top: 20px;
+      display: flex;
+      flex-direction: column;
+      margin-top: -660px;
+      margin-left: 1050px;
+    }
+
+    .new {
+      color: rgb(255, 153, 0);
+    }
+
+    h2 {
+      color: rgb(255, 94, 0);
+    }
+
+    .footer {
+      display: flex;
+      gap: 30px;
+      align-items: flex-end;
+      margin-top: 170px;
+      margin-left: 100px;
+    }
+
+    .cont {
+      display: flex;
+      flex-direction: row;
+    }
+
+    .img {
+      height: 160px;
+    }
+
+    .koma {
+      margin-top: -20px;
+      margin-left: 20px;
+      flex-direction: column;
+    }
+
+    .koma2 {
+      margin-top: -20px;
+      margin-left: 20px;
+      flex-direction: column;
+    }
+
+    .koma3 {
+      margin-top: -20px;
+      margin-left: 20px;
+      flex-direction: column;
+    }
+
+    h1 {
+      font-size: 60px;
+      padding-left: 100px;
+      font-weight: bolder;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .photo {
+      width: 900px;
+      padding-left: 100px;
+    }
+
+    .sp2 {
+      color: gray;
+      border-bottom: 1px solid gray;
+      padding-bottom: 20px;
+    }
+
+    .sp1 {
+      color: gray;
+    }
+
+    .info {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      position: absolute;
+      left: 530px;
+      bottom: 530px;
+      font-size: large;
+      text-align: left;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <div class="left">
+      <div class="top">
+        <img style="padding-left: 50px;" src="/assets/images/logo.svg">
+        <div class="right">
+          <a href="#">Home</a>
+          <a href="#">New</a>
+          <a href="#">Popular</a>
+          <a href="#">Trending</a>
+          <a href="#">Categories</a>
+        </div>
+      </div>
+
+
+      <img class="photo" src="/assets/images/image-web-3-desktop.jpg">
+      <h1><b>The Bright <br>Future of <br> Web 3.0?</b></h1>
+
+      <div class="info">
+        <p>We dive into the next evolution of the web that <br> claims to put the power of the platforms back <br>into
+          the hands of the people.
+          But is it really <br> fulfilling its promise?</p>
+        <button>Read more</button>
+      </div>
+    </div>
+    <div class="box">
+      <div class="new">
+        <h2><b></b>New</b></h2>
+      </div>
+
+      <h3><b>Hydrogen VS Electric Cars</b></h3>
+      <span class="sp2">Will hydrogen-fueled cars ever catch up <br> to EVs?</span>
+
+      <h3><b>The Downsides of AI Artistry</b></h3>
+      <span class="sp2">What are the possible adverse effects of <br> on-demand AI image generation?</span>
+
+      <h3><b>Is VC Funding Drying Up?</b></h3>
+      <span class="sp1">Private funding by VC firms is down 50% <br> YOY. We take a look at what that means.</span>
+    </div>
+
+    <div class="footer">
+      <div class="cont">
+        <img class="img" src="/assets/images/image-retro-pcs.jpg">
+        <div class="koma">
+          <h2>01</h2>
+          <h4><b>Reviving Retro PCs</b></h4>
+          <p>What happens when old PCs <br> are given modern upgrades?</p>
+        </div>
+      </div>
+
+      <div class="cont">
+        <img class="img" src="/assets/images/image-top-laptops.jpg">
+        <div class="koma2">
+          <h2>02</h2>
+          <h4><b>Top 10 Laptops of 2022</b></h4>
+          <p>Our best picks for various <br> needs and budgets.</p>
+        </div>
+      </div>
+      <div class="cont">
+        <img class="img" src="/assets/images/image-gaming-growth.jpg">
+        <div class="koma3">
+          <h2>03</h2>
+          <h4><b>The Growth of Gaming</b></h4>
+          <p>How the pandemic has sparked <br> fresh opportunities.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  </div>
+  </div>
+</body>
+
+</html>
